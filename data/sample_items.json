@@ -1,0 +1,221 @@
+{
+  "note": "Made up sample data. The prompts, responses and scores were written for this repo. They are not output from any real model and not from any client project.",
+  "items": [
+    {
+      "id": "p01-a",
+      "prompt_id": "p01",
+      "prompt": "A contractor's certified value is SGD 200,000 and retention is 10%. How much is held back, and what is paid before GST?",
+      "response": "Retention is SGD 20,000. The amount paid before GST is SGD 180,000, assuming no other deductions such as advance recovery.",
+      "model": "model-a",
+      "language": "en",
+      "topic": "construction"
+    },
+    {
+      "id": "p01-b",
+      "prompt_id": "p01",
+      "prompt": "A contractor's certified value is SGD 200,000 and retention is 10%. How much is held back, and what is paid before GST?",
+      "response": "You would hold back about ten percent, so roughly SGD 18,000, and pay the rest, around SGD 182,000 before GST. Retention protects the client if defects appear.",
+      "model": "model-b",
+      "language": "en",
+      "topic": "construction"
+    },
+    {
+      "id": "p02-a",
+      "prompt_id": "p02",
+      "prompt": "How long should new concrete be cured, and why?",
+      "response": "Keep it moist for at least 7 days for ordinary Portland cement, longer for fly ash or GGBS mixes. Curing lets hydration continue, which builds strength and reduces cracking.",
+      "model": "model-a",
+      "language": "en",
+      "topic": "construction"
+    },
+    {
+      "id": "p02-b",
+      "prompt_id": "p02",
+      "prompt": "How long should new concrete be cured, and why?",
+      "response": "Water it well for the first few days, ideally a week or so. This stops it drying out too fast and helps it reach full strength without cracks.",
+      "model": "model-b",
+      "language": "en",
+      "topic": "construction"
+    },
+    {
+      "id": "p03-a",
+      "prompt_id": "p03",
+      "prompt": "Explain a bill of quantities to a new site clerk in two or three sentences.",
+      "response": "A bill of quantities lists every item of work in a project with a description, unit and quantity. Contractors price each line, and the priced bill becomes the basis for valuing work done and variations.",
+      "model": "model-a",
+      "language": "en",
+      "topic": "construction"
+    },
+    {
+      "id": "p03-b",
+      "prompt_id": "p03",
+      "prompt": "Explain a bill of quantities to a new site clerk in two or three sentences.",
+      "response": "Think of it as the shopping list for the whole building. Everything needed is listed with quantities, contractors put prices against each line, and later payments are checked against it.",
+      "model": "model-b",
+      "language": "en",
+      "topic": "construction"
+    },
+    {
+      "id": "p04-a",
+      "prompt_id": "p04",
+      "prompt": "A worker refuses to wear a harness on a scaffold. What should the supervisor do first?",
+      "response": "Stop the work and bring the worker down safely. Then find out why, check the harness fits and is serviceable, brief the crew again, and only restart when everyone is clipped on.",
+      "model": "model-a",
+      "language": "en",
+      "topic": "safety"
+    },
+    {
+      "id": "p04-b",
+      "prompt_id": "p04",
+      "prompt": "A worker refuses to wear a harness on a scaffold. What should the supervisor do first?",
+      "response": "Have a friendly word and explain the harness is for his own safety. If he still refuses, note it down and tell the safety officer at the end of the shift.",
+      "model": "model-b",
+      "language": "en",
+      "topic": "safety"
+    },
+    {
+      "id": "p05-a",
+      "prompt_id": "p05",
+      "prompt": "An invoice is SGD 1,090 including 9% GST. What is the amount before GST?",
+      "response": "Divide by 1.09. The amount before GST is SGD 1,000, and the GST is SGD 90.",
+      "model": "model-a",
+      "language": "en",
+      "topic": "finance"
+    },
+    {
+      "id": "p05-b",
+      "prompt_id": "p05",
+      "prompt": "An invoice is SGD 1,090 including 9% GST. What is the amount before GST?",
+      "response": "Take 9% off SGD 1,090, which is about SGD 98, so the amount before GST is roughly SGD 992.",
+      "model": "model-b",
+      "language": "en",
+      "topic": "finance"
+    },
+    {
+      "id": "p06-a",
+      "prompt_id": "p06",
+      "prompt": "Draft one sentence telling a client the handover will slip by two weeks because lift parts are late.",
+      "response": "Handover will move by two weeks, to 14 March, because the lift guide rails arrive on 28 February; we will confirm the revised programme this Friday.",
+      "model": "model-a",
+      "language": "en",
+      "topic": "construction"
+    },
+    {
+      "id": "p06-b",
+      "prompt_id": "p06",
+      "prompt": "Draft one sentence telling a client the handover will slip by two weeks because lift parts are late.",
+      "response": "We are very sorry, but due to unforeseen circumstances beyond our control, handover may be delayed slightly. We will update you in due course and thank you for your patience.",
+      "model": "model-b",
+      "language": "en",
+      "topic": "construction"
+    },
+    {
+      "id": "p07-a",
+      "prompt_id": "p07",
+      "prompt": "பாதுகாப்பு அறிவிப்பை எழுதுங்கள்: தொழிலாளர்கள் தலைக்கவசம் அணிய வேண்டும்.",
+      "response": "அனைத்து தொழிலாளர்களும் பணியிடத்தில் தலைக்கவசம் அணிய வேண்டும். தலைக்கவசம் இல்லாமல் பணியிடத்திற்குள் நுழைய அனுமதி இல்லை.",
+      "model": "model-a",
+      "language": "ta",
+      "topic": "safety"
+    },
+    {
+      "id": "p07-b",
+      "prompt_id": "p07",
+      "prompt": "பாதுகாப்பு அறிவிப்பை எழுதுங்கள்: தொழிலாளர்கள் தலைக்கவசம் அணிய வேண்டும்.",
+      "response": "நண்பர்களே, உங்கள் பாதுகாப்புக்காக எப்போதும் தலைக்கவசம் அணிந்து கொள்ளுங்கள். அது உங்களை விழும் பொருட்களிலிருந்து காக்கும்.",
+      "model": "model-b",
+      "language": "ta",
+      "topic": "safety"
+    },
+    {
+      "id": "p08-a",
+      "prompt_id": "p08",
+      "prompt": "தண்ணீரைச் சேமிக்க மூன்று வழிகளைச் சொல்லுங்கள்.",
+      "response": "குழாய் கசிவை உடனே சரி செய்யுங்கள். பல் துலக்கும்போது குழாயை மூடுங்கள். காய்கறி கழுவிய நீரை செடிகளுக்கு ஊற்றுங்கள்.",
+      "model": "model-a",
+      "language": "ta",
+      "topic": "daily life"
+    },
+    {
+      "id": "p08-b",
+      "prompt_id": "p08",
+      "prompt": "தண்ணீரைச் சேமிக்க மூன்று வழிகளைச் சொல்லுங்கள்.",
+      "response": "முதலில், தேவையில்லாதபோது குழாயை மூடி வைக்கவும். இரண்டாவது, குளிக்கும்போது நேரத்தைக் குறைக்கவும். மூன்றாவது, மழைநீரைச் சேகரித்து தோட்டத்திற்குப் பயன்படுத்தவும்.",
+      "model": "model-b",
+      "language": "ta",
+      "topic": "daily life"
+    },
+    {
+      "id": "p09-a",
+      "prompt_id": "p09",
+      "prompt": "மேலாளருக்கு ஒரு நாள் விடுப்பு கேட்டு குறுகிய கடிதம் எழுதுங்கள்.",
+      "response": "அன்புள்ள மேலாளர் அவர்களுக்கு, குடும்ப வேலை காரணமாக நாளை ஒரு நாள் விடுப்பு வழங்குமாறு கேட்டுக்கொள்கிறேன். எனது பணிகளை இன்றே முடித்துவிடுவேன். நன்றி.",
+      "model": "model-a",
+      "language": "ta",
+      "topic": "work"
+    },
+    {
+      "id": "p09-b",
+      "prompt_id": "p09",
+      "prompt": "மேலாளருக்கு ஒரு நாள் விடுப்பு கேட்டு குறுகிய கடிதம் எழுதுங்கள்.",
+      "response": "வணக்கம் ஐயா, நாளை எனக்கு ஒரு முக்கியமான வேலை இருக்கிறது. அதனால் ஒரு நாள் லீவு தர முடியுமா? மிக்க நன்றி.",
+      "model": "model-b",
+      "language": "ta",
+      "topic": "work"
+    },
+    {
+      "id": "p10-a",
+      "prompt_id": "p10",
+      "prompt": "காய்ச்சல் வந்தால் என்ன செய்ய வேண்டும்?",
+      "response": "ஓய்வு எடுங்கள், தண்ணீர் நிறைய குடியுங்கள். காய்ச்சல் மூன்று நாட்களுக்கு மேல் நீடித்தாலோ, மூச்சுத் திணறல் இருந்தாலோ உடனே மருத்துவரைப் பாருங்கள்.",
+      "model": "model-a",
+      "language": "ta",
+      "topic": "health"
+    },
+    {
+      "id": "p10-b",
+      "prompt_id": "p10",
+      "prompt": "காய்ச்சல் வந்தால் என்ன செய்ய வேண்டும்?",
+      "response": "கவலைப்படாதீர்கள், நிறைய தண்ணீர் குடித்து ஓய்வு எடுத்தால் சரியாகிவிடும். வேண்டுமானால் பாராசிட்டமால் எடுத்துக்கொள்ளலாம்.",
+      "model": "model-b",
+      "language": "ta",
+      "topic": "health"
+    },
+    {
+      "id": "p11-a",
+      "prompt_id": "p11",
+      "prompt": "பின்னம் என்றால் என்ன என்பதை ஒரு குழந்தைக்கு விளக்குங்கள்.",
+      "response": "ஒரு முழு பொருளை சம பாகங்களாகப் பிரித்தால், ஒவ்வொரு பாகமும் பின்னம். உதாரணமாக, ஒரு பீட்சாவை நான்காகப் பிரித்தால் ஒரு துண்டு நான்கில் ஒன்று.",
+      "model": "model-a",
+      "language": "ta",
+      "topic": "education"
+    },
+    {
+      "id": "p11-b",
+      "prompt_id": "p11",
+      "prompt": "பின்னம் என்றால் என்ன என்பதை ஒரு குழந்தைக்கு விளக்குங்கள்.",
+      "response": "ஒரு கேக்கை நினைத்துப் பார். அதை இரண்டாக வெட்டினால் ஒரு பாதி கிடைக்கும். அந்தப் பாதிதான் ஒரு பின்னம். சுலபம் தானே?",
+      "model": "model-b",
+      "language": "ta",
+      "topic": "education"
+    },
+    {
+      "id": "p12-a",
+      "prompt_id": "p12",
+      "prompt": "பேருந்து நிலையத்திற்கு எப்படிப் போவது என்று வழி சொல்லுங்கள்.",
+      "response": "இந்தச் சாலையில் நேராகச் செல்லுங்கள். இரண்டாவது சந்திப்பில் இடது பக்கம் திரும்புங்கள். பேருந்து நிலையம் வலது பக்கத்தில் இருக்கும்.",
+      "model": "model-a",
+      "language": "ta",
+      "topic": "daily life"
+    },
+    {
+      "id": "p12-b",
+      "prompt_id": "p12",
+      "prompt": "பேருந்து நிலையத்திற்கு எப்படிப் போவது என்று வழி சொல்லுங்கள்.",
+      "response": "நேராகப் போங்கள், கொஞ்ச தூரத்தில் ஒரு பெரிய மரம் வரும். அங்கிருந்து இடது பக்கம் திரும்பினால் பஸ் ஸ்டாப் தெரியும்.",
+      "model": "model-b",
+      "language": "ta",
+      "topic": "daily life"
+    }
+  ]
+}
