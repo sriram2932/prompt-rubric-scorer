@@ -1,0 +1,6 @@
+Disagreements of 2 points or more
+
+  p06-b tone: rater-1 gave 2, rater-2 gave 4 (gap 2)
+    rater-1: Vague corporate wording, no date.
+  p09-b tone: rater-1 gave 3, rater-2 gave 5 (gap 2)
+    rater-1: Too casual for a manager.

@@ -1,0 +1,36 @@
+Rubric: response quality, English and Tamil
+
+Accuracy (accuracy), weight 3, scale 1 to 5
+  Is the answer right? Wrong figures and invented rules score low, even if the writing is smooth.
+  1: Wrong or misleading
+  2: Major error
+  3: Mostly right, one real gap
+  4: Right, small slip
+  5: Right and precise
+
+Completeness (completeness), weight 2, scale 1 to 5
+  Does it answer every part of the prompt, with the detail asked for?
+  1: Barely answers
+  2: Misses a main part
+  3: Covers the main part only
+  4: Covers nearly all
+  5: Covers all, nothing padded
+
+Tone (tone), weight 1, scale 1 to 5
+  Does it sound right for the reader: clear, polite, not stiff, not overfamiliar?
+  1: Rude or confusing
+  2: Stiff or off register
+  3: Acceptable
+  4: Natural and polite
+  5: Exactly right for the reader
+
+Tamil fluency (tamil_fluency), weight 2, scale 1 to 5
+  For Tamil answers only. Natural word order, correct case endings, no English words where a common Tamil word exists. Mark NA for English answers.
+  1: Hard to follow
+  2: Frequent errors
+  3: Understandable, plainly translated
+  4: Natural, minor slips
+  5: Reads like a native writer
+
+Total weight: 8
+A criterion marked NA drops out and the other weights rescale.

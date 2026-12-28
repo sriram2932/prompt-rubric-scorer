@@ -1,0 +1,25 @@
+item_id,prompt_id,model,language,topic,mean_score,accuracy,completeness,tone,tamil_fluency,rater_spread
+p01-a,p01,model-a,en,construction,85.42,5.00,4.00,3.50,,4.17
+p01-b,p01,model-b,en,construction,43.75,2.00,3.00,4.50,,4.17
+p02-a,p02,model-a,en,construction,85.42,4.50,5.00,3.00,,12.50
+p02-b,p02,model-b,en,construction,58.33,3.00,3.50,4.00,,8.33
+p03-a,p03,model-a,en,construction,85.42,5.00,4.00,3.50,,4.17
+p03-b,p03,model-b,en,construction,64.58,3.50,3.00,5.00,,12.50
+p04-a,p04,model-a,en,safety,91.67,5.00,4.50,4.00,,8.33
+p04-b,p04,model-b,en,safety,35.42,2.00,2.50,3.50,,4.17
+p05-a,p05,model-a,en,finance,83.33,5.00,4.00,3.00,,0.00
+p05-b,p05,model-b,en,finance,35.42,1.50,3.00,4.00,,12.50
+p06-a,p06,model-a,en,construction,85.42,4.00,5.00,4.50,,4.17
+p06-b,p06,model-b,en,construction,45.83,3.00,2.50,3.00,,16.67
+p07-a,p07,model-a,ta,safety,78.12,5.00,4.00,3.00,3.50,6.25
+p07-b,p07,model-b,ta,safety,76.56,4.00,3.00,4.50,5.00,3.12
+p08-a,p08,model-a,ta,daily life,84.38,4.50,5.00,3.50,4.00,6.25
+p08-b,p08,model-b,ta,daily life,84.38,4.00,4.50,5.00,4.50,12.50
+p09-a,p09,model-a,ta,work,68.75,4.00,3.50,4.00,3.50,12.50
+p09-b,p09,model-b,ta,work,53.12,3.00,3.00,4.00,3.00,6.25
+p10-a,p10,model-a,ta,health,85.94,5.00,4.50,3.50,4.00,9.38
+p10-b,p10,model-b,ta,health,53.12,2.50,2.00,4.50,4.50,12.50
+p11-a,p11,model-a,ta,education,71.88,4.50,4.00,3.50,3.00,6.25
+p11-b,p11,model-b,ta,education,78.12,4.00,3.00,5.00,5.00,0.00
+p12-a,p12,model-a,ta,daily life,71.88,4.00,4.00,3.00,4.00,0.00
+p12-b,p12,model-b,ta,daily life,53.12,3.00,2.50,4.00,3.50,12.50

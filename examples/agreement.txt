@@ -1,0 +1,10 @@
+Rater agreement: rater-1 vs rater-2
+
+  accuracy: 24 pairs, exact 75%, within one 100%, mean gap 0.25, bias -0.25, kappa 0.661, weighted kappa 0.894 (almost perfect)
+  completeness: 24 pairs, exact 67%, within one 100%, mean gap 0.33, bias -0.17, kappa 0.532, weighted kappa 0.798 (substantial)
+  tone: 24 pairs, exact 50%, within one 92%, mean gap 0.58, bias 0.33, kappa 0.250, weighted kappa 0.411 (moderate)
+  tamil_fluency: 12 pairs, exact 58%, within one 100%, mean gap 0.42, bias -0.42, kappa 0.375, weighted kappa 0.643 (substantial)
+  overall: 84 pairs, exact 63%, within one 98%, mean gap 0.39, bias -0.08, kappa 0.475, weighted kappa 0.736 (substantial)
+
+Bias is the second rater minus the first, so a negative bias means the second rater scores lower on average.
+Weighted kappa is the number to trust on an ordered scale. The word labels are rough bands, not verdicts.
